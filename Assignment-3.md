@@ -49,7 +49,7 @@ This wiki serves as a resource for understanding the key aspects of [Your Topic/
 
   For example:
   ```bash
-   git clone https://github.com/username/repository.git
+  git clone https://github.com/username/repository.git
   
 
 5. Navigate to the Repository: Change into the directory of the cloned repository:
