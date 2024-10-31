@@ -63,11 +63,22 @@ This wiki serves as a resource for understanding the key aspects of [Your Topic/
 
 ## Contributing
 
-Delna G
+We welcome contributions! To contribute, please follow these steps:
 
-Bob Smith
-
-Charlie Brown
+1. Fork the repository.
+2. Create a new branch:
+   ```
+   git checkout -b feature-branch
+   ```
+3. Make your changes and commit them:
+   ```
+   git commit -m "Add a new feature"
+   ```
+4. Push to your branch:
+   ```
+   git push origin feature-branch
+   ```
+5. Submit a Pull Request.
 
 
 ## License
