@@ -59,3 +59,18 @@ This wiki serves as a resource for understanding the key aspects of [Your Topic/
    ```
 
 6. Open the Project: You can now open the project in your preferred code editor.
+
+
+## Contributing
+
+Delna G
+
+Bob Smith
+
+Charlie Brown
+
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
