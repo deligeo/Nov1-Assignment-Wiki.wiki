@@ -48,8 +48,9 @@ This wiki serves as a resource for understanding the key aspects of [Your Topic/
    git clone URL
 
   For example:
-  ```bash
-  git clone https://github.com/username/repository.git
+  
+      ```bash
+   git clone https://github.com/username/repository.git
   
 
 5. Navigate to the Repository: Change into the directory of the cloned repository:
