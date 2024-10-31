@@ -1,4 +1,4 @@
-# Assignment 2: Wiki Project
+# Understand how to create Wiki
 
 ## Overview
 
