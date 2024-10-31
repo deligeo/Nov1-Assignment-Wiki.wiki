@@ -43,8 +43,15 @@ This wiki serves as a resource for understanding the key aspects of [Your Topic/
 
 4. **Clone the Repository:**
    Run the following command, replacing `URL` with the copied URL:
-   ```bash
+  
+      ```bash
    git clone URL
+
+
+
+
+
+
 
    For example:
    git clone https://github.com/username/repository.git
