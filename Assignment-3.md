@@ -2,7 +2,7 @@
 
 ## Overview
 
-This wiki serves as a resource for understanding the key aspects of [Your Topic/Project Name]. It includes sections on features, installation, usage, contributing, and more.
+This wiki serves as a resource for understanding the key aspects of this project. It includes sections on features, installation, contributing, and License.
 
 ## Table of Contents
 
