@@ -83,5 +83,5 @@ We welcome contributions! To contribute, please follow these steps:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/deligeo/Nov1-Assignment-Wiki/blob/main/LICENSE) file for details.
 
